@@ -1,0 +1,498 @@
+[
+  {
+    "title": "Éjjeli ügynök",
+    "year": 2023,
+    "genre": "Akció, Dráma",
+    "imdb_rating": 7.4,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Árnyvadászok - A végzet ereklyéi",
+    "year": 2016,
+    "genre": "Fantasy, Dráma, Akció, Románc",
+    "imdb_rating": 6.5,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Wu Wei: Az öt elem küzdelme",
+    "year": 2019,
+    "genre": "Harcművészet, Fantasy, Akció",
+    "imdb_rating": 6.4,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Wednesday",
+    "year": 2022,
+    "genre": "Fantasy",
+    "imdb_rating": 8.0,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Warrior",
+    "year": 2019,
+    "genre": "Akció, Történelmi, Bűnügyi",
+    "imdb_rating": 8.4,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Végzet: A Winx Saga",
+    "year": 2021,
+    "genre": "Fanatsy, kaland, Dráma",
+    "imdb_rating": 6.8,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Vikingek: Valhalla",
+    "year": 2022,
+    "genre": "Történelmi, Háborús, Akció, Kaland",
+    "imdb_rating": 7.4,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Vikingek",
+    "year": 2013,
+    "genre": "Történelmi, Dráma, Kaland, Akció",
+    "imdb_rating": 8.5,
+    "imdb_id": null,
+    "seasons": 6
+  },
+  {
+    "title": "Tokyo Vice",
+    "year": 2022,
+    "genre": "Bűnügyi, Dráma",
+    "imdb_rating": 8.1,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "The Witcher",
+    "year": 2019,
+    "genre": "Kaland, Fantasy",
+    "imdb_rating": 7.9,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "The Pacific - A hős alakulat",
+    "year": 2010,
+    "genre": "Háborús, Történelmi, Dráma",
+    "imdb_rating": 8.3,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "The Last of Us",
+    "year": 2023,
+    "genre": "Horror,Akció,Kaland",
+    "imdb_rating": 8.5,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Sunderland, amíg csak élek",
+    "year": 2018,
+    "genre": "Sport, Dokumentum",
+    "imdb_rating": 8.1,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Suburra: Véres Róma",
+    "year": 2017,
+    "genre": "Bűnügyi,Akció, Dráma",
+    "imdb_rating": 7.9,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Stranger Things",
+    "year": 2016,
+    "genre": "Fantasy, Sci-Fi",
+    "imdb_rating": 8.6,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "Sons of Anarchy",
+    "year": 2008,
+    "genre": "Akció, Dráma, Bűnügyi, Thriller",
+    "imdb_rating": 8.5,
+    "imdb_id": null,
+    "seasons": 7
+  },
+  {
+    "title": "Sons of Anarchy",
+    "year": 2008,
+    "genre": "Akció, Dráma, Bűnügyi, Thriller",
+    "imdb_rating": 8.5,
+    "imdb_id": null,
+    "seasons": 7
+  },
+  {
+    "title": "Shadow and Bone - Árnyék és csont",
+    "year": 2021,
+    "genre": "Fantasy, Dráma, Kaland",
+    "imdb_rating": 7.5,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Senna",
+    "year": 2024,
+    "genre": "Életrajzi, Dráma",
+    "imdb_rating": 8.2,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Sandman: Az álmok fejedelme",
+    "year": 2022,
+    "genre": "Fantasy, Horror, Dráma",
+    "imdb_rating": 7.7,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Róma",
+    "year": 2005,
+    "genre": "Akció, Dráma, Történelmi",
+    "imdb_rating": 8.7,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Romulus",
+    "year": 2020,
+    "genre": "Fantasy, Dráma, Történelmi",
+    "imdb_rating": 7.0,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Ragnarök",
+    "year": 2020,
+    "genre": "Fanatsy, Szuperfős, Akció",
+    "imdb_rating": 7.3,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Ozark",
+    "year": 2017,
+    "genre": "Bűnügyi, Dráma",
+    "imdb_rating": 8.4,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "Outer Banks",
+    "year": 2020,
+    "genre": "Akció, Dráma",
+    "imdb_rating": 7.5,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "Narcos: Mexikó",
+    "year": 2018,
+    "genre": "Dráma, Bűnügyi, Életrajzi",
+    "imdb_rating": 8.3,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Narcos",
+    "year": 2015,
+    "genre": "Dráma, Bűnügyi, Életrajzi, Akció",
+    "imdb_rating": 8.7,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Nagykutya",
+    "year": 2011,
+    "genre": "Bűnügyi, Dráma",
+    "imdb_rating": 8.4,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Michael Jordan - Az utolsó bajnokságig",
+    "year": 2020,
+    "genre": "Életrajzi, Sport, Történelmi",
+    "imdb_rating": 9.0,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Mayans MC",
+    "year": 2018,
+    "genre": "Akció, Dráma, Bűnügyi, Thriller",
+    "imdb_rating": 7.5,
+    "imdb_id": null,
+    "seasons": 5
+  },
+  {
+    "title": "Marco Polo",
+    "year": 2014,
+    "genre": "Történelmi, Kaland, Dráma",
+    "imdb_rating": 7.9,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Manifest",
+    "year": 2018,
+    "genre": "Sci-Fi, Dráma",
+    "imdb_rating": 7.0,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "Manifest",
+    "year": 2018,
+    "genre": "Sci-Fi, Dráma",
+    "imdb_rating": 7.0,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "Manifest",
+    "year": 2018,
+    "genre": "Sci-Fi, Dráma",
+    "imdb_rating": 7.0,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "Maffiózók",
+    "year": 1999,
+    "genre": "Bűnügyi, Dráma, Akció",
+    "imdb_rating": 9.2,
+    "imdb_id": null,
+    "seasons": 7
+  },
+  {
+    "title": "Lost in Space - Elveszve az űrben",
+    "year": 2018,
+    "genre": "Sci-Fi, Kaland, Dráma",
+    "imdb_rating": 7.3,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Locke & Key - Kulcs a zárját",
+    "year": 2020,
+    "genre": "Fantasy, Dráma",
+    "imdb_rating": 7.3,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Hunyadi",
+    "year": 2024,
+    "genre": "Életrajzi, Történelmi, Dráma",
+    "imdb_rating": 7.6,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Gomorra",
+    "year": 2014,
+    "genre": "Bnügyi,Akció, Dráma",
+    "imdb_rating": 8.6,
+    "imdb_id": null,
+    "seasons": 5
+  },
+  {
+    "title": "Gikszer",
+    "year": 2015,
+    "genre": "Horros, Dráma",
+    "imdb_rating": 7.2,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "FUBAR",
+    "year": 2023,
+    "genre": "Akció, Kaland",
+    "imdb_rating": 6.5,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Fehér hó",
+    "year": 2017,
+    "genre": "Bűnügyi, Dráma",
+    "imdb_rating": 8.4,
+    "imdb_id": null,
+    "seasons": 6
+  },
+  {
+    "title": "Engedetlen hősök",
+    "year": 2022,
+    "genre": "Háborús, Dráma, Akció",
+    "imdb_rating": 8.2,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Drót",
+    "year": 2002,
+    "genre": "Bűnügyi, Dráma, Thriller",
+    "imdb_rating": 9.3,
+    "imdb_id": null,
+    "seasons": 5
+  },
+  {
+    "title": "Dark",
+    "year": 2017,
+    "genre": "Dráma, Thriller, Krimi",
+    "imdb_rating": 8.7,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Csernobil",
+    "year": 2019,
+    "genre": "Történelmi, Katasztrófa, Dokumentum",
+    "imdb_rating": 9.3,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Cobra Kai",
+    "year": 2018,
+    "genre": "Harművészet, kció, Dráma",
+    "imdb_rating": 8.4,
+    "imdb_id": null,
+    "seasons": 6
+  },
+  {
+    "title": "Birmingham bandája",
+    "year": 2013,
+    "genre": "Bűnügyi, Dráma",
+    "imdb_rating": 8.7,
+    "imdb_id": null,
+    "seasons": 6
+  },
+  {
+    "title": "Berlin",
+    "year": 2023,
+    "genre": "Bűnügyi, Dráma, Akció",
+    "imdb_rating": 7.0,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Barbárok",
+    "year": 2020,
+    "genre": "Kaland. Történelmi, Akció",
+    "imdb_rating": 7.2,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Banshee",
+    "year": 2013,
+    "genre": "Akció, Dráma, Thriller",
+    "imdb_rating": 8.4,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "Az északi határvidék",
+    "year": 2016,
+    "genre": "Történelmi, Kaland, Dráma",
+    "imdb_rating": 7.1,
+    "imdb_id": null,
+    "seasons": 3
+  },
+  {
+    "title": "Az utolsó királyság",
+    "year": 2015,
+    "genre": "Történelmi, Kaland, Dráma, Akció",
+    "imdb_rating": 8.5,
+    "imdb_id": null,
+    "seasons": 5
+  },
+  {
+    "title": "Az Oszmán Birodalom felemelkedése",
+    "year": 2020,
+    "genre": "Történelmi, Akció, Dráéma",
+    "imdb_rating": 8.0,
+    "imdb_id": null,
+    "seasons": 2
+  },
+  {
+    "title": "Az izraeli kém",
+    "year": 2019,
+    "genre": "Életrajzi, Történelmi",
+    "imdb_rating": 7.9,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Az elit alakulat",
+    "year": 2001,
+    "genre": "Háborús, Akció, Dráma",
+    "imdb_rating": 9.4,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "A sínek másik oldalán",
+    "year": 2021,
+    "genre": "Bűnügyi, Akció, Thriller",
+    "imdb_rating": 7.1,
+    "imdb_id": null,
+    "seasons": 4
+  },
+  {
+    "title": "A nagy pénzrablás",
+    "year": 2017,
+    "genre": "Bűnügyi, Akció, Dráma, Akció",
+    "imdb_rating": 8.2,
+    "imdb_id": null,
+    "seasons": 5
+  },
+  {
+    "title": "A legyőzött",
+    "year": 2020,
+    "genre": "Történelmi, Dráma",
+    "imdb_rating": 7.1,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "A 3-test-probléma",
+    "year": 2024,
+    "genre": "Fantasy, Sci-fi, Dráma",
+    "imdb_rating": 7.5,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "1899",
+    "year": 2022,
+    "genre": "Kaland, Dráma",
+    "imdb_rating": 7.3,
+    "imdb_id": null,
+    "seasons": 1
+  },
+  {
+    "title": "Manifest",
+    "year": 2018,
+    "genre": "Sci-Fi, Dráma",
+    "imdb_rating": 7.0,
+    "imdb_id": null,
+    "seasons": 4
+  }
+]

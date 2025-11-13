@@ -1,0 +1,54 @@
+{
+  "characters": [
+    {
+      "name": "Johnny Lawrence",
+      "title": "Cobra Kai",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Jaxon \"Jax\" Teller",
+      "title": "Sons of Anarchy",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Thomas Shelby",
+      "title": "Birmingham bandája",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Ragnar Lothbrok",
+      "title": "Vikingek",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Miguel Diaz",
+      "title": "Cobra Kai",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Geralt",
+      "title": "The Witcher",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Ciro Di Marzio",
+      "title": "Gomorra",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Björn “Ironside” Lothbrok",
+      "title": "Vikingek",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Jace Wayland/Herondale",
+      "title": "Árnyvadászok - A végzet ereklyéi",
+      "role": "Főszereplő"
+    },
+    {
+      "name": "Lagertha Lothbrok",
+      "title": "Vikingek",
+      "role": "Főszereplő"
+    }
+  ]
+}
